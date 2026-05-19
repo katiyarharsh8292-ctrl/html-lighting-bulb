@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style type="text/css">
+body{
+margin: 0;
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+background:rgb(0, 0, 0);
+flex-direction: column;
+}
+
+img{
+    width: 250px;
+transition: 0.5s;
+}
+
+.on{
+   filter: drop-shadow(0px 0px 60px yellow); 
+}
+.onbtn{
+    color: rgba(0, 0, 0, 0.938);
+    background: rgb(16, 178, 223);
+}
+.offbtn{
+    color: black;
+    background: rgb(11, 175, 225);
+}
+button{
+margin: top 10px; 
+width: 60px;
+border-radius:2px ;
+border: none;
+cursor: pointer;
+padding: 10px 25px;
+
+}
+.button-box{
+    margin-top: 30px;
+
+}
+</style>
+<title>bulb</title>
+</head>
+<body>
+    <img src="off.png" id="bulb">
+<div class="button-box">
+    
+<button class="onbtn" onclick="bulbon()">on</button>
+<button class="offbtn" onclick="bulboff()">off</button>
+</div>
+<script>
+let bulb=document.getElementById("bulb");
+function bulbon(){
+    bulb.src="on.png";
+    bulb.classList.add("on");
+}
+function bulboff(){
+    bulb.src="off.png";
+    bulb.classList.remove("on");
+}
+
+</script>
+
+
+ </body>
+ 
+ 
+</html>
